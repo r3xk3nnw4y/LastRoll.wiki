@@ -2,6 +2,6 @@
 
 ## 8-26-25
 
-### 4:45 - 5:05
+### 4:45pm - 5:05pm
 
 Topic: Basic Introductory Meeting - Discussed Shop Ideas, Got to Know Each Other, and What we could do vs not do. 
