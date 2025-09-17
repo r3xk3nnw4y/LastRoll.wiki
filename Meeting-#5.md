@@ -1,1 +1,15 @@
 # Planning For Diagrams
+
+## 9-15-25
+
+### 5:00pm - 5:40pm
+
+Planned out things for sprint 2.
+
+Grayson - Do models and diagrams for 3.2.1-3.2.5 and start working on the front end.
+
+James - Do models and diagrams for the buyer functions and start working on the front end.
+
+Jack - Do models and diagrams for 3.3.3 - 3.3.7 and start working on the back end.
+
+Tess - Do models and diagrams for the remaining functions and start working on the back end.
