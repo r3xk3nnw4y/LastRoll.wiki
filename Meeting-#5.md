@@ -8,10 +8,10 @@ Planned out things for sprint 2.
 
 All were present.
 
-Grayson - Do models and diagrams for 3.2.1-3.2.5 and start working on the front end.
+Grayson - Do models and diagrams for 3.2.1-3.2.5 and start working on the front end. - Planning on fleshing out front end. - Worked on the SRS.
 
-James - Do models and diagrams for the buyer functions and start working on the front end.
+James - Do models and diagrams for the buyer functions and start working on the front end. - Planning on fleshing out front end. Worked on the SRS.
 
-Jack - Do models and diagrams for 3.3.3 - 3.3.7 and start working on the back end.
+Jack - Do models and diagrams for 3.3.3 - 3.3.7 and start working on the back end. - Planning on - Worked on the SRS.
 
-Tess - Do models and diagrams for the remaining functions and start working on the back end.
+Tess - Do models and diagrams for the remaining functions and start working on the back end. - Planning on - Worked on the SRS.
