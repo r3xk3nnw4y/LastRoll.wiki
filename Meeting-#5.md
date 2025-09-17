@@ -1,4 +1,4 @@
-# Planning For Diagrams
+# Planning For Diagrams (Note: add future plans)
 
 ## 9-15-25
 
