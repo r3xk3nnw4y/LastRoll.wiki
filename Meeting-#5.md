@@ -6,6 +6,8 @@
 
 Planned out things for sprint 2.
 
+All were present.
+
 Grayson - Do models and diagrams for 3.2.1-3.2.5 and start working on the front end.
 
 James - Do models and diagrams for the buyer functions and start working on the front end.
