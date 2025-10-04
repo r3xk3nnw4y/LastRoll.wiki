@@ -17,7 +17,7 @@
 [SellerSellDashSeq.drawio](https://github.com/user-attachments/files/22690501/SellerSellDashSeq.drawio)
 
 [SellerListCreateSeq.drawio](https://github.com/user-attachments/files/22690509/SellerListCreateSeq.drawio)
-[SellerListCreateSeq.drawio.xml](https://github.com/user-attachments/files/22690510/SellerListCreateSeq.dr
+[SellerListCreateSeq.drawio.xml](https://github.com/user-attachments/files/22690510/SellerListCreateSeq.drawio.xml)
 
 [SellerListModifySeq.drawio.xml](https://github.com/user-attachments/files/22690518/SellerListModifySeq.drawio.xml)
 [SellerListModifySeq.drawio](https://github.com/user-attachments/files/22690519/SellerListModifySeq.drawio)
@@ -36,4 +36,3 @@
 
 [SellerSalesHistSeq.drawio.xml](https://github.com/user-attachments/files/22690560/SellerSalesHistSeq.drawio.xml)
 [SellerSalesHistSeq.drawio](https://github.com/user-attachments/files/22690561/SellerSalesHistSeq.drawio)
-awio.xml)
